@@ -9,7 +9,6 @@
     "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ceu0ha7wnn/out/v1/b7d8b57a595e4f35be5e0134316be2b1/cenc.mpd",
     "section": "liveSports",
     "streams": [
-      
       {
         "name": "TAPMAD - AQ",
         "url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8",
@@ -20,7 +19,6 @@
         "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
         "show": "yes"
       },
-      
       {
         "name": "SONYLIV KAN - AQ",
         "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2711/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795859073~acl=/*~id=84541746357047622259354396811637~hmac=5fc3f6f7912b214bf6e2f2512263bd5102f9db826ca2478451c781ebc55c17e3",
@@ -40,6 +38,6 @@
     },
     "timeUpdateStatus": "NOT FOUND",
     "timeUpdateMessage": "No exact team-pair match found in API.",
-    "timeCheckedAt": "2026-11-29T07:06:17+06:00"
+    "timeCheckedAt": "2026-11-29T14:45:10+06:00"
   }
 }

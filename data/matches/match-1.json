@@ -81,11 +81,11 @@
     ],
     "show": "yes",
     "id": 2,
-    "startTime": "2026-11-18T09:30:00+06:00",
-    "endTime": "2026-11-18T18:10:00+06:00",
+    "startTime": "2026-11-30T21:00:00+06:00",
+    "endTime": "2026-11-30T23:10:00+06:00",
     "enabled": true,
     "status": "auto",
-    "matchType": "Cricket|ODI",
+    "matchType": "Football | U-17 World Cup",
     "drm": {
       "scheme": "clearkey",
       "license": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"

@@ -148,7 +148,8 @@
     {
       "name": "Argentina",
       "aliases": [
-        "Argentina U17"
+        "Argentina U17",
+        "Argentina"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Argentina%20.svg"
     },
@@ -418,6 +419,13 @@
         "South Africa"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/South%20Africa.svg"
+    },
+    {
+      "name": "Mexico",
+      "aliases": [
+        "Mexico"
+      ],
+      "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Mexico.svg"
     }
   ]
 }

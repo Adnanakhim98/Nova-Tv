@@ -9,39 +9,13 @@
     "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
     "section": "liveSports",
     "streams": [
-      {
-        "name": "SKY SPORTS CRICKET",
-        "url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
-        "show": "yes"
-      },
-      {
-        "name": "FANCODE FHD",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/avqlywnuzx/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "1994b1df7dfd2e8a8d7b9bf3fb900285:22a1444b3da18e139191665b3d652835"
-        },
-        "show": "yes"
-      },
-      {
-        "name": "WILLOW - AQ",
-        "url": "https://a96aivottlinear-a.akamaihd.net/OTTB/pdx-nitro/live/clients/dash/enc/fhmmqyl8ck/out/v1/34dd0d9326ac481e816ff0573f59be3b/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "1b2d04c3583cb8cd35fdf091453a9927:9584b37353992c00415eac1ae42cb3df"
-        },
-        "show": "yes"
-      },
+     
       {
         "name": "TAPMAD - AQ",
         "url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8",
         "show": "yes"
       },
-      {
-        "name": "TAMASHA PRO AQ",
-        "url": "https://cdn03lhr-n.tamashaweb.com:8087/appcast/BANvsSAF-SVOD-abr/playlist.m3u8",
-        "show": "yes"
-      },
+      
       {
         "name": "EURO SPORTS - AQ",
         "url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
@@ -73,27 +47,8 @@
         "name": "A SPORTS - AQ",
         "url": "https://live.msnetworks.net/a-sports/master.m3u8",
         "show": "yes"
-      },
-      {
-        "name": "A SPORTS HD",
-        "url": "https://tvsen6.aynaott.com/zv68oqPDu7MZZwmHhRxt/tracks-v1a1/mono.ts.m3u8",
-        "show": "yes"
-      },
-      {
-        "name": "T SPORTS HD",
-        "url": "https://playztv-apps.pages.dev/ptv-sports/index.m3u8",
-        "show": "yes"
-      },
-      {
-        "name": "SD STREAM",
-        "url": "http://193.47.62.59/hls/RREGEGEAA.m3u8",
-        "show": "yes"
-      },
-      {
-        "name": "FANCODE [IND]",
-        "url": "https://in-mc-vod.fancode.com/mumbai/4250651_english_hls_d4285d152438599_1ta-di_h264/index.m3u8",
-        "show": "yes"
       }
+      
     ],
     "show": "yes",
     "id": 5,

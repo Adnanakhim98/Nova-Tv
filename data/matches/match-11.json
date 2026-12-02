@@ -1,6 +1,6 @@
 {
   "match": {
-    "name": "Fulham Vs Manchester City",
+    "name": "FC Barcelona Vs Atlético Madrid",
     "category": "Live Sports",
     "logo": "🏆",
     "logoUrl": "",
@@ -83,11 +83,11 @@
     ],
     "show": "yes",
     "id": 11,
-    "startTime": "2026-11-21T18:30:00+06:00",
-    "endTime": "2026-11-21T20:50:00+06:00",
+    "startTime": "2026-12-03T02:30:00+06:00",
+    "endTime": "2026-12-03T04:50:00+06:00",
     "enabled": true,
     "status": "auto",
-    "matchType": "Footbal | EPL",
+    "matchType": "Footbal | La-Liga",
     "drm": {
       "scheme": "clearkey",
       "license": "65f9ed4580a4af3c117a339c44cdfe3b:3e7d40c4b2ca331fe48bd65acae439d7"

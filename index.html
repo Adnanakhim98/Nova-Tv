@@ -1903,10 +1903,8 @@ window.playStream=playStream;
 async function playStream(rawUrl,name="Live TV",category="LIVE TV",drm=null,fallbackUrl=""){
  const requestId=++playRequestId;
  const parsed=parseStreamInput(rawUrl,drm),url=parsed.url;
- // Rutube livestream URLs are signed HLS playlists. Keep the complete query
- // string (s/e/scheme tokens) untouched and explicitly route them through Shaka HLS.
- const isRutubeHls=/^(https?:)?\\/\\/(?:[^/]+\\.)?rutube\\.ru\\//i.test(url) &&
-   /\\.m3u8(?:$|[?#])/i.test(url);
+ // Rutube signed livestream URLs are HLS. Preserve the full signed query string.
+ const isRutubeHls=/^(https?:)?\\/\\/(?:[^/]+\\.)?rutube\\.ru\\//i.test(url) && /\\.m3u8(?:$|[?#])/i.test(url);
  const kind=isRutubeHls?"hls":streamKind(url);
  const sportsMode=/live\s*sports|sports/i.test(String(category||"")) || !!(currentServerChannel&&isSportsChannel(currentServerChannel));
  if(!/^https?:\/\//i.test(url)){alert("সঠিক http:// অথবা https:// URL দিন।");return}
@@ -2022,20 +2020,14 @@ async function playStream(rawUrl,name="Live TV",category="LIVE TV",drm=null,fall
    engine="Shaka ("+(kind==="mpd"?"MPEG-DASH":"HLS")+")";
    activeShaka=new shaka.Player(video);
    const player=activeShaka;
+   if(isRutubeHls)console.info("SPORTYNOVA: Rutube signed HLS detected; signed query parameters preserved.");
    // Start at a stable SD/medium rendition for faster startup. Keep adaptive
    // bitrate disabled unless the user explicitly chooses Auto, avoiding frequent quality jumps.
    player.configure({
-     streaming:{
-       bufferingGoal: isRutubeHls?12:8,
-       rebufferingGoal:2,
-       bufferBehind:20,
-       lowLatencyMode:false,
-       retryParameters:{maxAttempts:5,baseDelay:350,backoffFactor:1.5,timeout:15000}
-     },
+     streaming:{bufferingGoal:isRutubeHls?12:8,rebufferingGoal:2,bufferBehind:20,lowLatencyMode:false,retryParameters:{maxAttempts:5,baseDelay:350,backoffFactor:1.5,timeout:15000}},
      abr:{enabled:false,defaultBandwidthEstimate:700000,bandwidthUpgradeTarget:0.95,bandwidthDowngradeTarget:0.85,switchInterval:30},
      manifest:{retryParameters:{maxAttempts:5,baseDelay:350,backoffFactor:1.5,timeout:15000}}
    });
-   if(isRutubeHls)console.info("SPORTYNOVA: Rutube signed HLS playlist detected; query token preserved.");
    // Optional ClearKey support from the existing JSON URL format: |drmScheme=clearkey&drmLicense=KID:KEY
    if(parsed.scheme==="clearkey"&&parsed.license){
      const pair=parsed.license.split(":");

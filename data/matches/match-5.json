@@ -54,8 +54,8 @@
     "enabled": true,
     "status": "auto",
     "matchType": "CRICKETS | ODI match",
-    "timeUpdateStatus": "NOT FOUND",
-    "timeUpdateMessage": "No exact team-pair match found in API.",
-    "timeCheckedAt": "2026-12-05T16:41:05+06:00"
+    "timeUpdateStatus": "API_ERROR",
+    "timeUpdateMessage": "HTTP 503: Service Unavailable",
+    "timeCheckedAt": "2026-12-06T01:00:27+06:00"
   }
 }

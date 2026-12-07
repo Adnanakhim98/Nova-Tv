@@ -15,7 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 JSON_PATH = ROOT / "data" / "matches" / "match-20.json"
 PLAYLIST_URL = os.environ.get(
     "SPORTS_M3U_URL",
-    "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/Sports_data.m3u",
+    "https://raw.githubusercontent.com/sportlive18/NNN/refs/heads/main/sports.json",
 )
 
 def fetch_text(url):

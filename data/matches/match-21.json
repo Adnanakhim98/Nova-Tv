@@ -16,22 +16,34 @@
           "scheme": "clearkey",
           "license": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
         },
-        "show": "yes"
+        "show": "yes",
+        "timeUpdateStatus": "NOT FOUND",
+        "timeUpdateMessage": "No exact team-pair match found in API.",
+        "timeCheckedAt": "2026-12-07T22:23:15+06:00"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - GHD SPORTS HD",
         "url": "http://193.47.62.41/hls/mmmm.m3u8",
-        "show": "yes"
+        "show": "yes",
+        "timeUpdateStatus": "NOT FOUND",
+        "timeUpdateMessage": "No exact team-pair match found in API.",
+        "timeCheckedAt": "2026-12-07T22:23:17+06:00"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - CN SERVER HD",
         "url": "https://live05.yefpwmc.app/live/88508431_tsc.m3u8",
-        "show": "yes"
+        "show": "yes",
+        "timeUpdateStatus": "NOT FOUND",
+        "timeUpdateMessage": "No exact team-pair match found in API.",
+        "timeCheckedAt": "2026-12-07T22:23:19+06:00"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - GHD SPORTS SD",
         "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8?",
-        "show": "yes"
+        "show": "yes",
+        "timeUpdateStatus": "NOT FOUND",
+        "timeUpdateMessage": "No exact team-pair match found in API.",
+        "timeCheckedAt": "2026-12-07T22:23:22+06:00"
       }
     ],
     "show": "yes",
@@ -47,6 +59,6 @@
     },
     "timeUpdateStatus": "NOT FOUND",
     "timeUpdateMessage": "No exact team-pair match found in API.",
-    "timeCheckedAt": "2026-12-07T10:42:12+06:00"
+    "timeCheckedAt": "2026-12-07T22:23:12+06:00"
   }
 }

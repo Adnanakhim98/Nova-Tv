@@ -16,10 +16,7 @@
           "scheme": "clearkey",
           "license": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
         },
-        "show": "yes",
-        "timeUpdateStatus": "NOT FOUND",
-        "timeUpdateMessage": "No exact team-pair match found in API.",
-        "timeCheckedAt": "2026-12-09T08:27:19+06:00"
+        "show": "yes"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - TSN SPORTS - AQ",
@@ -28,10 +25,7 @@
           "scheme": "clearkey",
           "license": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37"
         },
-        "show": "yes",
-        "timeUpdateStatus": "NOT FOUND",
-        "timeUpdateMessage": "No exact team-pair match found in API.",
-        "timeCheckedAt": "2026-12-09T08:27:21+06:00"
+        "show": "yes"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - D Sports ES - AQ",
@@ -40,26 +34,17 @@
           "scheme": "clearkey",
           "license": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
         },
-        "show": "yes",
-        "timeUpdateStatus": "NOT FOUND",
-        "timeUpdateMessage": "No exact team-pair match found in API.",
-        "timeCheckedAt": "2026-12-09T08:27:24+06:00"
+        "show": "yes"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - GHD SPORTS HD",
         "url": "http://193.47.62.59/hls/QQQQAAAQQ.m3u8",
-        "show": "yes",
-        "timeUpdateStatus": "NOT FOUND",
-        "timeUpdateMessage": "No exact team-pair match found in API.",
-        "timeCheckedAt": "2026-12-09T08:27:26+06:00"
+        "show": "yes"
       },
       {
         "name": "23:30 - U17 World Championship: Italy U17 vs Brazil U17 - CN SERVER HD",
         "url": "https://live05.yefpwmc.app/live/33982309_tsc.m3u8",
-        "show": "yes",
-        "timeUpdateStatus": "NOT FOUND",
-        "timeUpdateMessage": "No exact team-pair match found in API.",
-        "timeCheckedAt": "2026-12-09T08:27:28+06:00"
+        "show": "yes"
       }
     ],
     "show": "yes",

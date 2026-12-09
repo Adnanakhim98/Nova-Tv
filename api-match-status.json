@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:04:55+06:00",
+  "updatedAt": "2026-12-09T08:29:53+06:00",
   "provider": "TheSportsDB",
   "counts": {
     "scanned": 36,
@@ -15,7 +15,7 @@
       "team1": "Paris Saint-Germain",
       "team2": "Olympique Lyonnais",
       "tournament": "",
-      "checkedAt": "2026-12-08T22:59:09+06:00",
+      "checkedAt": "2026-12-09T08:21:56+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -24,7 +24,7 @@
       "team1": "Bangladesh W",
       "team2": "Australia W",
       "tournament": "",
-      "checkedAt": "2026-12-08T22:59:11+06:00",
+      "checkedAt": "2026-12-09T08:21:58+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -33,7 +33,7 @@
       "team1": "Australia",
       "team2": "South africa",
       "tournament": "",
-      "checkedAt": "2026-12-08T22:59:13+06:00",
+      "checkedAt": "2026-12-09T08:22:01+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -42,7 +42,7 @@
       "team1": "Pakistan",
       "team2": "Srilanka",
       "tournament": "",
-      "checkedAt": "2026-12-08T22:59:16+06:00",
+      "checkedAt": "2026-12-09T08:22:03+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -51,7 +51,7 @@
       "team1": "India",
       "team2": "West indies",
       "tournament": "",
-      "checkedAt": "2026-12-08T22:59:18+06:00",
+      "checkedAt": "2026-12-09T08:22:05+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -60,79 +60,7 @@
       "team1": "Man City",
       "team2": "Liverpool.",
       "tournament": "",
-      "checkedAt": "2026-12-08T22:59:20+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-25.json",
-      "object": "match",
-      "team1": "Victory Super Heros Hajigonj",
-      "team2": "Team Galaxy",
-      "tournament": "",
-      "checkedAt": "2026-12-08T22:59:23+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-17.json",
-      "object": "match",
-      "team1": "ABU DHABI T20 LEAGUE",
-      "team2": "ABU DHABI T20 LEAGUE",
-      "tournament": "",
-      "checkedAt": "2026-12-08T22:59:25+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-15.json",
-      "object": "match",
-      "team1": "Bangladesh A",
-      "team2": "Sri lanka A",
-      "tournament": "",
-      "checkedAt": "2026-12-08T22:59:27+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-20.json",
-      "object": "match",
-      "team1": "Italy U17",
-      "team2": "Brazil U17",
-      "tournament": "",
-      "checkedAt": "2026-12-08T22:59:30+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-12.json",
-      "object": "match",
-      "team1": "Napoli Knights",
-      "team2": "Venice Livewires",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:00:37+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-14.json",
-      "object": "match",
-      "team1": "BG Pathum United (THA)",
-      "team2": "Tai Po FC (HKG)",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:01:44+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-16.json",
-      "object": "match",
-      "team1": "Afghanistan A",
-      "team2": "Hong Kong",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:01:47+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-7.json",
-      "object": "match",
-      "team1": "Australia",
-      "team2": "England",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:01:49+06:00",
+      "checkedAt": "2026-12-09T08:22:08+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -141,79 +69,7 @@
       "team1": "Pakistan",
       "team2": "India",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:01:52+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-8.json",
-      "object": "match",
-      "team1": "FC Barcelona",
-      "team2": "Deportivo de A Coruña",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:01:54+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-19.json",
-      "object": "match",
-      "team1": "Japan",
-      "team2": "Paraguay",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:01:57+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-13.json",
-      "object": "match",
-      "team1": "FC Barcelona",
-      "team2": "Villarreal",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:01:59+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-10.json",
-      "object": "match",
-      "team1": "Yas Lions",
-      "team2": "UAE Bulls",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:02:02+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-5.json",
-      "object": "match",
-      "team1": "Bangladesh",
-      "team2": "South Africa",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:02:04+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-11.json",
-      "object": "match",
-      "team1": "FC Barcelona",
-      "team2": "Atletico Madrid",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:02:07+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-23.json",
-      "object": "match",
-      "team1": "Pakistan A",
-      "team2": "India A",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:02:09+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-24.json",
-      "object": "match",
-      "team1": "Serbia",
-      "team2": "Germany",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:02:11+06:00",
+      "checkedAt": "2026-12-09T08:22:10+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -222,16 +78,16 @@
       "team1": "Espen U17",
       "team2": "Argentina U17",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:02:14+06:00",
+      "checkedAt": "2026-12-09T08:22:13+06:00",
       "status": "NOT FOUND"
     },
     {
-      "file": "data/matches/match-4.json",
+      "file": "data/matches/match-17.json",
       "object": "match",
-      "team1": "Brisbane Heat",
-      "team2": "Adelaide Strikers",
+      "team1": "ABU DHABI T20 LEAGUE",
+      "team2": "ABU DHABI T20 LEAGUE",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:02:16+06:00",
+      "checkedAt": "2026-12-09T08:22:15+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -240,7 +96,34 @@
       "team1": "Bangladesh Police Fc",
       "team2": "Abahani",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:02:19+06:00",
+      "checkedAt": "2026-12-09T08:22:18+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-12.json",
+      "object": "match",
+      "team1": "Napoli Knights",
+      "team2": "Venice Livewires",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:22:20+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-25.json",
+      "object": "match",
+      "team1": "Victory Super Heros Hajigonj",
+      "team2": "Team Galaxy",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:24:32+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-7.json",
+      "object": "match",
+      "team1": "Australia",
+      "team2": "England",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:24:35+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -249,70 +132,43 @@
       "team1": "Bangladesh A",
       "team2": "Pakistan A",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:02:21+06:00",
+      "checkedAt": "2026-12-09T08:24:37+06:00",
       "status": "NOT FOUND"
     },
     {
-      "file": "data/matches/match-22.json",
+      "file": "data/matches/match-5.json",
       "object": "match",
-      "team1": "MI Emirates",
-      "team2": "Vipers",
+      "team1": "Bangladesh",
+      "team2": "South Africa",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:04:34+06:00",
+      "checkedAt": "2026-12-09T08:24:40+06:00",
       "status": "NOT FOUND"
     },
     {
-      "file": "data/matches/match-21.json",
+      "file": "data/matches/match-23.json",
+      "object": "match",
+      "team1": "Pakistan A",
+      "team2": "India A",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:24:42+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-20.json",
       "object": "match",
       "team1": "Italy U17",
       "team2": "Brazil U17",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:04:36+06:00",
+      "checkedAt": "2026-12-09T08:24:45+06:00",
       "status": "NOT FOUND"
     },
     {
-      "file": "data/matches/match-21.json",
-      "object": "match.streams[0]",
-      "team1": "23:30 - U17 World Championship: Italy U17",
-      "team2": "Brazil U17 - FOX SPORTS - FHD",
+      "file": "data/matches/match-4.json",
+      "object": "match",
+      "team1": "Brisbane Heat",
+      "team2": "Adelaide Strikers",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:04:39+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-21.json",
-      "object": "match.streams[1]",
-      "team1": "23:30 - U17 World Championship: Italy U17",
-      "team2": "Brazil U17 - TSN SPORTS - AQ",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:04:41+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-21.json",
-      "object": "match.streams[2]",
-      "team1": "23:30 - U17 World Championship: Italy U17",
-      "team2": "Brazil U17 - D Sports ES - AQ",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:04:43+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-21.json",
-      "object": "match.streams[3]",
-      "team1": "23:30 - U17 World Championship: Italy U17",
-      "team2": "Brazil U17 - GHD SPORTS HD",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:04:46+06:00",
-      "status": "NOT FOUND"
-    },
-    {
-      "file": "data/matches/match-21.json",
-      "object": "match.streams[4]",
-      "team1": "23:30 - U17 World Championship: Italy U17",
-      "team2": "Brazil U17 - CN SERVER HD",
-      "tournament": "",
-      "checkedAt": "2026-12-08T23:04:48+06:00",
+      "checkedAt": "2026-12-09T08:24:47+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -321,7 +177,25 @@
       "team1": "Bangladesh A",
       "team2": "Afghanistan A",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:04:51+06:00",
+      "checkedAt": "2026-12-09T08:24:49+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-22.json",
+      "object": "match",
+      "team1": "MI Emirates",
+      "team2": "Vipers",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:24:52+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-14.json",
+      "object": "match",
+      "team1": "BG Pathum United (THA)",
+      "team2": "Tai Po FC (HKG)",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:24:54+06:00",
       "status": "NOT FOUND"
     },
     {
@@ -330,7 +204,133 @@
       "team1": "India",
       "team2": "New Zealand",
       "tournament": "",
-      "checkedAt": "2026-12-08T23:04:53+06:00",
+      "checkedAt": "2026-12-09T08:27:07+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-10.json",
+      "object": "match",
+      "team1": "Yas Lions",
+      "team2": "UAE Bulls",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:09+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-8.json",
+      "object": "match",
+      "team1": "FC Barcelona",
+      "team2": "Deportivo de A Coruña",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:12+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-16.json",
+      "object": "match",
+      "team1": "Afghanistan A",
+      "team2": "Hong Kong",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:14+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-21.json",
+      "object": "match",
+      "team1": "Italy U17",
+      "team2": "Brazil U17",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:16+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-21.json",
+      "object": "match.streams[0]",
+      "team1": "23:30 - U17 World Championship: Italy U17",
+      "team2": "Brazil U17 - FOX SPORTS - FHD",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:19+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-21.json",
+      "object": "match.streams[1]",
+      "team1": "23:30 - U17 World Championship: Italy U17",
+      "team2": "Brazil U17 - TSN SPORTS - AQ",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:21+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-21.json",
+      "object": "match.streams[2]",
+      "team1": "23:30 - U17 World Championship: Italy U17",
+      "team2": "Brazil U17 - D Sports ES - AQ",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:24+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-21.json",
+      "object": "match.streams[3]",
+      "team1": "23:30 - U17 World Championship: Italy U17",
+      "team2": "Brazil U17 - GHD SPORTS HD",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:26+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-21.json",
+      "object": "match.streams[4]",
+      "team1": "23:30 - U17 World Championship: Italy U17",
+      "team2": "Brazil U17 - CN SERVER HD",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:27:28+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-15.json",
+      "object": "match",
+      "team1": "Bangladesh A",
+      "team2": "Sri lanka A",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:29:41+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-11.json",
+      "object": "match",
+      "team1": "FC Barcelona",
+      "team2": "Atletico Madrid",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:29:43+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-24.json",
+      "object": "match",
+      "team1": "Serbia",
+      "team2": "Germany",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:29:46+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-19.json",
+      "object": "match",
+      "team1": "Japan",
+      "team2": "Paraguay",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:29:48+06:00",
+      "status": "NOT FOUND"
+    },
+    {
+      "file": "data/matches/match-13.json",
+      "object": "match",
+      "team1": "FC Barcelona",
+      "team2": "Villarreal",
+      "tournament": "",
+      "checkedAt": "2026-12-09T08:29:51+06:00",
       "status": "NOT FOUND"
     }
   ]

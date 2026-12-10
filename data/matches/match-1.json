@@ -6,76 +6,17 @@
     "logoUrl": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tottenham%20FC%20Vs%20Arsenal.jpg",
     "fallbackLogo": "⚽",
     "tone": "gold",
-    "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
+    "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914741~acl=/*~id=93769389734682261545305009573979~hmac=27f12ef22c73cc3cc70fe130348bc7ecb2f0c52bc95e8b7b4bf3811655d972f3",
     "section": "liveSports",
     "streams": [
       {
-        "name": "DSPORTS+ ARG+ FHD",
-        "url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
-        },
+        "name": "HD QUALITY",
+        "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914741~acl=/*~id=93769389734682261545305009573979~hmac=27f12ef22c73cc3cc70fe130348bc7ecb2f0c52bc95e8b7b4bf3811655d972f3",
         "show": "yes"
       },
       {
-        "name": "FOX2 SPORTS FHD",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        "show": "yes"
-      },
-      {
-        "name": "D SPORTS + FHD",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/z5oyxzsxdk/out/v1/7695a0f64a0e424b973d5b09a2a3eb91/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
-        },
-        "show": "yes"
-      },
-      {
-        "name": "HD STREAMING",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8?",
-        "show": "yes"
-      },
-      {
-        "name": "LOW QUALITY (USE VPN)",
-        "url": "http://193.47.62.41/hls/ZJJJJAAAQQ.m3u8",
-        "show": "yes"
-      },
-      {
-        "name": "FOX1 SPORTS FHD",
-        "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16"
-        },
-        "show": "yes"
-      },
-      {
-        "name": "D SPORTS ES",
-        "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ud6bnhthpj/out/v1/2639a2f4480f4269953de466d5f46463/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
-        },
-        "show": "yes"
-      },
-      {
-        "name": "TUDN MEXICO",
-        "url": "https://otte.cache.aiv-cdn.net/gru-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
-        "drm": {
-          "scheme": "clearkey",
-          "license": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411"
-        },
-        "show": "yes"
-      },
-      {
-        "name": "HD STREAM",
-        "url": "https://live3979.zundrixmediapipeline.com/live/channel11.m3u8",
+        "name": "SonyLiv (Asia)",
+        "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1012/ENG/master.m3u8",
         "show": "yes"
       }
     ],
@@ -86,10 +27,6 @@
     "enabled": true,
     "status": "auto",
     "matchType": "Cricket | T20",
-    "drm": {
-      "scheme": "clearkey",
-      "license": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"
-    },
     "timeUpdateStatus": "NOT FOUND",
     "timeUpdateMessage": "No exact team-pair match found in API.",
     "timeCheckedAt": "2026-12-09T21:12:50+06:00"

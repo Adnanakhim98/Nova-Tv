@@ -1,6 +1,6 @@
 {
   "match": {
-    "name": "Espen U17 Vs Argentina U17",
+    "name": " New Zealand Women Vs Bangladesh Women",
     "category": "Live Sports",
     "logo": "⚽",
     "logoUrl": "https://raw.githubusercontent.com/sm-monirulislam/Upcoming-and-Live-Sports-Data/main/match_image/Tottenham%20FC%20Vs%20Arsenal.jpg",
@@ -81,11 +81,11 @@
     ],
     "show": "yes",
     "id": 2,
-    "startTime": "2026-12-07T21:00:00+06:00",
-    "endTime": "2026-122-07T23:10:00+06:00",
+    "startTime": "2026-12-10T09:00:00+06:00",
+    "endTime": "2026-122-10T12:30:00+06:00",
     "enabled": true,
     "status": "auto",
-    "matchType": "Football | U-17 World Cup",
+    "matchType": "Cricket | T20",
     "drm": {
       "scheme": "clearkey",
       "license": "83f81c4cc1443991543de4e22eea7586:ddfd7ca653d6f35543d8edb3c688e20f"

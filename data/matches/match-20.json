@@ -1,0 +1,34 @@
+{
+  "match": {
+    "name": "Japan Vs Paraguay ",
+    "category": "Live Sports",
+    "logo": "🏆",
+    "logoUrl": "",
+    "fallbackLogo": "🏆",
+    "tone": "purple",
+    "url": "https://chatgpt.hereisman.net/playlist//load-playlist?&.m3u8",
+    "section": "liveSports",
+    "streams": [
+      {
+        "name": "BTV HD",
+        "url": "https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8",
+        "show": "yes"
+      },
+      {
+        "name": "T Sports HD",
+        "url": "https://tvsen5.aynaott.com/TnMn5kZz8aLmjklkk/index.m3u8",
+        "show": "yes"
+      }
+    ],
+    "show": "yes",
+    "id": 20,
+    "startTime": "2026-11-17T19:10:00+06:00",
+    "endTime": "2026-11-18T23:30:00+06:00",
+    "enabled": true,
+    "status": "auto",
+    "matchType": "Football | FIFA Friendly",
+    "timeUpdateStatus": "NOT FOUND",
+    "timeUpdateMessage": "No exact team-pair match found in API.",
+    "timeCheckedAt": "2026-12-10T11:48:46+06:00"
+  }
+}

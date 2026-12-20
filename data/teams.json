@@ -91,7 +91,8 @@
     {
       "name": "Perth Scorcher",
       "aliases": [
-        "Perth Scorchers"
+        "Perth Scorchers",
+        "Perth Scorcher"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Perth%20Scorcher.png"
     },
@@ -113,7 +114,8 @@
     {
       "name": "West indies",
       "aliases": [
-        "West indies Women"
+        "West indies Women",
+        "West indies"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/West%20indies%20.png"
     },
@@ -134,7 +136,8 @@
     {
       "name": "New zealand",
       "aliases": [
-        "New zealand Women"
+        "New zealand Women",
+        "New zealand"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/New%20zealand.svg"
     },
@@ -270,7 +273,8 @@
     {
       "name": "Australia",
       "aliases": [
-        "Australia Women"
+        "Australia Women",
+        "Australia"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Australia.svg"
     },
@@ -278,7 +282,8 @@
       "name": "Bangladesh",
       "aliases": [
         "Bangladesh A",
-        "Bangladesh Women"
+        "Bangladesh Women",
+        "Bangladesh"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Bangladesh.svg"
     },
@@ -423,9 +428,17 @@
     {
       "name": "Mexico",
       "aliases": [
-        "Mexico U17"
+        "Mexico U17",
+        "Mexico"
       ],
       "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Mexico.svg"
+    },
+    {
+      "name": "Hobart Hurricanes",
+      "aliases": [
+        "Hobart Hurricanes"
+      ],
+      "logo": "https://raw.githubusercontent.com/Adnanakhim98/Nova-Tv/main/logos/Hobart%20Hurricanes.png"
     }
   ]
 }

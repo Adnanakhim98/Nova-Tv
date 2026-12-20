@@ -1,6 +1,6 @@
 {
   "match": {
-    "name": "Bangladesh A Vs Afghanistan A",
+    "name": "New Zealand Women Vs Bangladesh Women",
     "category": "Live Sports",
     "logo": "🏆",
     "logoUrl": "",
@@ -58,11 +58,11 @@
     ],
     "show": "yes",
     "id": 6,
-    "startTime": "2026-11-21T16:00:00+06:00",
-    "endTime": "2026-11-22T01:30:00+06:00",
+    "startTime": "2026-12-21T04:00:00+06:00",
+    "endTime": "2026-12-21T12:30:00+06:00",
     "enabled": true,
     "status": "auto",
-    "matchType": "Cricket|Asia Cup-Final",
+    "matchType": "Cricket|ODI",
     "drm": {
       "scheme": "clearkey",
       "license": "6d9898b922c715df238b810032f99e04:24ce2fd66d77c73540f129ae83c967d7"

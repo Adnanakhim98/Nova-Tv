@@ -10,7 +10,7 @@
     "section": "liveSports",
     "streams": [
       {
-        "name": "TNT SPORTS - AQ",
+        "name": "TNT3UK SPORTS FHD",
         "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
         "drm": {
           "scheme": "clearkey",
@@ -19,8 +19,13 @@
         "show": "yes"
       },
       {
-        "name": "SonyLiv",
+        "name": "SonyLiv (Asia)",
         "url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120300/Criclive2012/ENG/master.m3u8",
+        "show": "yes"
+      },
+      {
+        "name": "SERVER+ HD",
+        "url": "https://file.genoads.com/ch1.m3u8",
         "show": "yes"
       }
     ],

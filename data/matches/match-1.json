@@ -42,7 +42,7 @@
     "matchType": "Cricket | ODI",
     "timeUpdateStatus": "NOT FOUND",
     "timeUpdateMessage": "No exact team-pair match found in API.",
-    "timeCheckedAt": "2026-12-22T14:00:46+06:00",
+    "timeCheckedAt": "2026-12-22T21:39:12+06:00",
     "drm": {
       "scheme": "clearkey",
       "license": "777ad30d13c686df928959d8ddb43bec:95a1dc7e7b3fac80d5a85b8078a58e41"

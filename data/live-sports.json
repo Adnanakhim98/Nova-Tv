@@ -52,7 +52,7 @@
       "matchType": "ODI",
       "timeUpdateStatus": "NOT FOUND",
       "timeUpdateMessage": "No exact team-pair match found in API.",
-      "timeCheckedAt": "2026-12-27T18:05:42+06:00"
+      "timeCheckedAt": "2026-12-28T00:01:23+06:00"
     },
     {
       "name": "Australia Vs South africa",
@@ -106,7 +106,7 @@
       "matchType": "TEST",
       "timeUpdateStatus": "NOT FOUND",
       "timeUpdateMessage": "No exact team-pair match found in API.",
-      "timeCheckedAt": "2026-12-27T18:05:45+06:00"
+      "timeCheckedAt": "2026-12-28T00:01:25+06:00"
     },
     {
       "name": "Pakistan Vs Srilanka",
@@ -160,7 +160,7 @@
       "matchType": "ODI",
       "timeUpdateStatus": "NOT FOUND",
       "timeUpdateMessage": "No exact team-pair match found in API.",
-      "timeCheckedAt": "2026-12-27T18:05:47+06:00"
+      "timeCheckedAt": "2026-12-28T00:01:28+06:00"
     },
     {
       "name": "India Vs West indies",
@@ -214,7 +214,7 @@
       "matchType": "T20",
       "timeUpdateStatus": "NOT FOUND",
       "timeUpdateMessage": "No exact team-pair match found in API.",
-      "timeCheckedAt": "2026-12-27T18:05:49+06:00"
+      "timeCheckedAt": "2026-12-28T00:01:30+06:00"
     },
     {
       "name": "Man City Vs Liverpool.",
@@ -268,7 +268,7 @@
       "matchType": "FOOTBALL",
       "timeUpdateStatus": "NOT FOUND",
       "timeUpdateMessage": "No exact team-pair match found in API.",
-      "timeCheckedAt": "2026-12-27T18:05:52+06:00"
+      "timeCheckedAt": "2026-12-28T00:01:33+06:00"
     },
     {
       "name": "New Sports 2",
